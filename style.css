@@ -1,0 +1,464 @@
+/* ==================== 1. RESET & COLOR VARIABLES ==================== */
+:root {
+  --bg-page: #faf8f5;
+  --bg-card: #ffffff;
+  --bg-accent-soft: #f1ece3;
+  --primary: #1b4332;
+  --primary-hover: #2d6a4f;
+  --gold: #b0893e;
+  --text-main: #222624;
+  --text-muted: #5a635e;
+  --border-color: #dcd6cc;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: var(--border-color);
+  margin: 2.5rem 0;
+}
+
+/* ==================== 2. HEADER & NAVIGATION ==================== */
+header {
+  background: linear-gradient(135deg, #132e22 0%, #1b4332 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.75rem 1.25rem 2rem;
+}
+
+header h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.5rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.4rem;
+}
+
+header p {
+  color: #e6dcc8;
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+header hr {
+  display: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+nav a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  background-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+/* ==================== 3. MAIN LAYOUT & TYPOGRAPHY ==================== */
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+section {
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.85rem;
+  color: var(--primary);
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--gold);
+  display: inline-block;
+}
+
+h3 {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin: 1.25rem 0 0.6rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+/* ==================== 4. ABOUT & FIGURE ==================== */
+figure {
+  margin: 1.25rem 0 1.5rem;
+  background-color: var(--bg-card);
+  padding: 0.75rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 0.6rem;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ==================== 5. ROOMS & SUITES CARDS ==================== */
+#rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+#rooms > h2,
+#rooms > p {
+  grid-column: 1 / -1;
+}
+
+#rooms article {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#rooms article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+#rooms article h3 {
+  margin-top: 0;
+}
+
+#rooms article ul {
+  list-style: none;
+  background-color: var(--bg-accent-soft);
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+#rooms article li {
+  padding: 0.2rem 0;
+  font-size: 0.95rem;
+}
+
+#rooms article a {
+  display: inline-block;
+  background-color: var(--primary);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  transition: background-color 0.2s ease;
+}
+
+#rooms article a:hover {
+  background-color: var(--primary-hover);
+  color: #ffffff;
+}
+
+/* ==================== 6. AMENITIES & DINING ==================== */
+dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+dl dt {
+  background-color: var(--bg-card);
+  border-left: 4px solid var(--gold);
+  padding: 0.75rem 1rem 0.25rem;
+  border-radius: 6px 6px 0 0;
+  color: var(--primary);
+}
+
+dl dd {
+  background-color: var(--bg-card);
+  border-left: 4px solid var(--gold);
+  padding: 0 1rem 0.85rem;
+  margin-bottom: 0.5rem;
+  border-radius: 0 0 6px 6px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  box-shadow: var(--shadow);
+}
+
+#dining ol {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1.25rem 1.25rem 1.25rem 2.4rem;
+  box-shadow: var(--shadow);
+}
+
+#dining li {
+  padding: 0.35rem 0;
+}
+
+/* ==================== 7. RATES TABLE ==================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+caption {
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 0.65rem;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border: 1px solid var(--border-color);
+}
+
+thead {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--bg-accent-soft);
+}
+
+tfoot {
+  background-color: #ebe4d8;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+/* ==================== 8. REVIEWS & FAQ ==================== */
+blockquote {
+  background-color: var(--bg-card);
+  border-left: 5px solid var(--gold);
+  padding: 1.25rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin: 1rem 0 1.5rem;
+  font-style: italic;
+}
+
+blockquote footer {
+  background: none;
+  color: var(--text-muted);
+  padding: 0;
+  text-align: left;
+  font-style: normal;
+  font-weight: 600;
+}
+
+details {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 0.75rem;
+  box-shadow: var(--shadow);
+}
+
+summary {
+  font-weight: 700;
+  color: var(--primary);
+  cursor: pointer;
+}
+
+details p {
+  margin-top: 0.65rem;
+  margin-bottom: 0;
+  color: var(--text-muted);
+}
+
+/* ==================== 9. BOOKING FORM ==================== */
+form {
+  background-color: var(--bg-card);
+  padding: 1.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+fieldset {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.4rem;
+}
+
+legend {
+  font-weight: 700;
+  color: var(--primary);
+  padding: 0 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 0.35rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #bfb8ac;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: #fdfcfb;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(27, 67, 50, 0.15);
+}
+
+input[type="checkbox"] {
+  margin-right: 0.45rem;
+  accent-color: var(--primary);
+}
+
+button {
+  padding: 0.7rem 1.35rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 0.6rem;
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"] {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--primary-hover);
+}
+
+button[type="reset"] {
+  background-color: #e4dfd5;
+  color: var(--text-main);
+}
+
+button[type="reset"]:hover {
+  background-color: #d3ccc0;
+}
+
+/* ==================== 10. FOOTER ==================== */
+body > footer {
+  background-color: #132e22;
+  color: #e6dcc8;
+  text-align: center;
+  padding: 2.5rem 1.25rem;
+}
+
+body > footer h2 {
+  color: #ffffff;
+  border-bottom-color: var(--gold);
+}
+
+address {
+  font-style: normal;
+  margin: 0.75rem 0 1.25rem;
+  line-height: 1.8;
+}
+
+body > footer a {
+  color: #f0cf85;
+  text-decoration: none;
+}
+
+body > footer a:hover {
+  text-decoration: underline;
+}
+
+/* ==================== 11. MOBILE RESPONSIVENESS ==================== */
+@media (max-width: 640px) {
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 0.6rem;
+  }
+}
